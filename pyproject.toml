@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mambopro"
+version = "0.1.0"
+description = "Bidirectional Mamba-2 for single-channel EEG sleep staging"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Peter Shao"}
+]
+keywords = ["EEG", "sleep staging", "Mamba-2", "state space model"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "mne>=1.6",
+  "numpy>=1.26",
+  "PyYAML>=6.0",
+  "scikit-learn>=1.4",
+  "scipy>=1.11",
+  "torch>=2.2",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+cuda = [
+  "causal-conv1d==1.6.1",
+  "mamba-ssm==2.3.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/petershao666/MAMBOPro"
+Repository = "https://github.com/petershao666/MAMBOPro"
+Issues = "https://github.com/petershao666/MAMBOPro/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

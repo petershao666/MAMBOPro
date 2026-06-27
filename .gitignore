@@ -1,0 +1,38 @@
+.DS_Store
+.idea/
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data and experiment artifacts
+data/
+mne_data/
+outputs/
+checkpoints/
+saved_models/
+logs_and_results/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+
+# Local credentials and environment
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+token*.json
+
+# Internal and binary research materials
+*.pdf
+*.whl
+*.zip
+*.pptx

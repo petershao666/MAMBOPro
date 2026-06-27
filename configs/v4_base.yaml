@@ -1,0 +1,30 @@
+dataset: SleepEDF-20
+sampling_rate: 100
+epoch_seconds: 30
+wake_crop_epochs: 60
+sequence_length: 15
+
+model:
+  d_model: 128
+  d_state: 64
+  d_conv: 4
+  expand: 2
+  head_dim: 16
+  dropout: 0.15
+  mamba_layers: 3
+  classes: 5
+
+training:
+  batch_size: 128
+  evaluation_batch_size: 256
+  maximum_epochs: 40
+  learning_rate: 0.0003
+  weight_decay: 0.01
+  gradient_clip: 1.0
+  early_stopping_patience: 15
+  focal_gamma: 1.0
+  seed: 42
+  amp: bf16
+
+inference:
+  hmm_smoothing: false

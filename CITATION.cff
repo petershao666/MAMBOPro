@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use MAMBOPro v4, please cite this software."
+title: "MAMBOPro v4: Bidirectional Mamba-2 for Single-Channel EEG Sleep Staging"
+type: software
+authors:
+  - family-names: Shao
+    given-names: Peter
+repository-code: "https://github.com/petershao666/MAMBOPro"
+version: 0.1.0
+date-released: 2026-06-27
+license: MIT
+keywords:
+  - sleep staging
+  - EEG
+  - Mamba-2
+  - state space model
+  - deep learning

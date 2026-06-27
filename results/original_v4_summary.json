@@ -1,0 +1,41 @@
+{
+  "status": "preliminary_original_experiment",
+  "model": "MAMBOProV4",
+  "dataset": "Sleep-EDF-20",
+  "channel": "Fpz-Cz",
+  "n_center_epoch_predictions": 20346,
+  "evaluation_note": "The held-out fold was monitored during checkpoint selection in the original notebook. Full leakage-safe rerun pending.",
+  "pooled": {
+    "accuracy": 0.8491103902486975,
+    "macro_f1": 0.8127256045006348,
+    "cohen_kappa": 0.7917313759668217
+  },
+  "stage_names": [
+    "W",
+    "N1",
+    "N2",
+    "N3",
+    "REM"
+  ],
+  "precision": [
+    0.9146014735432016,
+    0.5238095238095238,
+    0.9096521429419446,
+    0.8333333333333334,
+    0.8146530810286269
+  ],
+  "recall": [
+    0.861786052382455,
+    0.6653225806451613,
+    0.8328260869565217,
+    0.9057363300905736,
+    0.8940362087326944
+  ],
+  "f1": [
+    0.887408610885459,
+    0.586145648312611,
+    0.8695454803381943,
+    0.8680276482880566,
+    0.8525006346788525
+  ]
+}
